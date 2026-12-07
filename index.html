@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Thomas Dental Center</title>
+<meta name="description" content="Dental implants and full restorations in Los Algodones, explained before you cross: your price, your plan, your trip and your doctor.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&family=Public+Sans:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --sand:#F3EDE3;--sand-2:#EAE1D2;--paper:#FFFDF8;
+  --ink:#172321;--ink-2:#47544F;--line:#D8CDBB;--line-2:#E6DDCF;
+  --teal:#0D4C49;--teal-2:#093A38;--teal-3:#13625E;--tint:#D9E7E2;--on-teal:#F3EDE3;--on-teal-2:#BCD5CE;
+  --gold:#C98B1E;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r:18px;--wrap:1240px;--gut:max(5vw,20px);
+  --shadow:0 22px 48px -22px rgba(23,35,33,.38),0 2px 6px rgba(23,35,33,.06);
+}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 17px/1.6 var(--sans);overflow-x:clip;font-variant-numeric:tabular-nums;caret-color:var(--teal)}
+::selection{background:var(--teal);color:var(--on-teal)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;line-height:1.06;text-wrap:balance;margin:0}
+h1 em,h2 em{font-style:italic;font-weight:400}
+p{margin:0}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gut)}
+.band{padding:clamp(72px,9vw,128px) 0}
+.h2{font-size:clamp(2.1rem,3.6vw,3.15rem)}
+.lead{font-size:clamp(1.05rem,1.3vw,1.2rem);color:var(--ink-2);max-width:60ch;line-height:1.55}
+.muted{color:var(--ink-2)}
+.small{font-size:.875rem;line-height:1.5}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--teal);color:var(--on-teal);padding:10px 16px;border-radius:10px;z-index:300}
+.skip:focus{top:12px}
+svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tbc{font-size:.75rem;font-family:var(--sans);font-weight:600;letter-spacing:.02em;color:var(--teal);background:var(--tint);border-radius:99px;padding:2px 8px;vertical-align:.18em;white-space:nowrap;font-style:normal}
+
+/* Buttons and doors */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:99px;border:1.5px solid transparent;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--teal);color:var(--on-teal)}
+.btn-primary:hover{background:var(--teal-2);text-decoration:none}
+.btn-line{border-color:var(--teal);color:var(--teal);background:transparent}
+.btn-line:hover{background:var(--tint);text-decoration:none}
+.btn-paper{background:var(--paper);color:var(--teal)}
+.btn-paper:hover{background:#fff;text-decoration:none}
+.btn-ghost{border-color:rgba(243,237,227,.55);color:var(--on-teal)}
+.btn-ghost:hover{border-color:var(--on-teal);background:rgba(243,237,227,.08);text-decoration:none}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:100;background:var(--sand);transition:box-shadow .3s}
+.hdr.scrolled{box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(23,35,33,.35)}
+.hdr .wrap{display:flex;align-items:center;gap:28px;height:80px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo img{width:44px;height:44px}
+.logo b{display:block;font-family:var(--serif);font-weight:500;font-size:1.32rem;line-height:1;letter-spacing:-.01em}
+.logo small{display:block;font-size:.7rem;letter-spacing:.22em;font-weight:600;color:var(--ink-2);margin-top:5px}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-size:.97rem;color:var(--ink);padding:6px 0;border-bottom:1.5px solid transparent}
+.nav a:hover{border-bottom-color:var(--teal)}
+.hdr-doors{display:flex;gap:10px;flex:none}
+.hdr .btn{min-height:46px;padding:0 18px;font-size:.95rem}
+.menu-btn{display:none;width:46px;height:46px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);align-items:center;justify-content:center;cursor:pointer}
+@media (max-width:1080px){.nav{display:none}.hdr-doors{margin-left:auto}.menu-btn{display:inline-flex}}
+@media (max-width:600px){
+  .hdr .wrap{height:64px;gap:8px}
+  .logo img{width:36px;height:36px}.logo b{font-size:1.1rem}.logo small{font-size:.7rem;letter-spacing:.12em}
+  .hdr .btn{min-height:42px;padding:0 13px;font-size:.88rem}
+  .call-num{display:none}
+  .menu-btn{width:42px;height:42px}
+}
+@media (max-width:600px){.hdr .wrap{padding:0 14px;gap:6px}.hdr .logo small{display:none}.hdr .btn-line{padding:0 12px}.hdr .btn-primary{gap:6px;padding:0 13px}.menu-btn{width:40px;height:40px}}
+@media (max-width:420px){.hdr .logo > span{display:none}}
+.menu{position:fixed;inset:0;z-index:200;background:var(--sand);display:none;flex-direction:column;padding:20px var(--gut) 32px;overflow-y:auto}
+.menu.open{display:flex}
+.menu-top{display:flex;justify-content:space-between;align-items:center;height:44px;margin-bottom:24px}
+.menu a.big{font-family:var(--serif);font-size:1.9rem;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.menu .btn{margin-top:22px}
+
+/* Hero */
+.hero{padding:clamp(28px,5vw,64px) 0 clamp(48px,6vw,88px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(2.35rem,3.95vw,3.5rem);line-height:1.02;letter-spacing:-.022em}
+.hero h1 em{display:block;color:var(--teal-3)}
+.proof{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:26px;font-size:.98rem}
+.stars{display:inline-flex;gap:2px;color:var(--gold)}
+.stars svg{width:18px;height:18px;fill:currentColor}
+.proof b{font-weight:700}
+.proof span.d{color:var(--ink-2);font-size:.9rem}
+.hero .lead{margin-top:22px}
+.doors{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero-pic{position:relative;padding-bottom:112px}
+.hero-pic figure{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:5/5.6;background:var(--sand-2)}
+.hero-pic figure img{width:100%;height:100%;object-fit:cover;object-position:3% 50%}
+.cap{position:absolute;right:14px;top:14px;background:rgba(23,35,33,.62);color:#fff;font-size:.78rem;padding:6px 11px;border-radius:99px;backdrop-filter:blur(6px)}
+.plan-card{position:absolute;left:clamp(-56px,-3.5vw,-16px);bottom:0;width:min(330px,82%);background:var(--paper);border-radius:14px;box-shadow:var(--shadow);padding:18px 20px 16px;font-size:.92rem}
+.plan-card .pc-h{font-family:var(--serif);font-weight:500;font-size:1.25rem;line-height:1.1;letter-spacing:-.015em;margin:0 0 10px}
+.pc-row{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px dotted var(--line)}
+.pc-row span:last-child{font-weight:600;white-space:nowrap}
+.pc-save{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:10px;padding-top:10px;border-top:2px solid var(--ink)}
+.pc-save b{font-family:var(--serif);font-size:1.7rem;font-weight:500;color:var(--teal);white-space:nowrap}
+.pc-foot{margin-top:8px;color:var(--ink-2);font-size:.78rem}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-pic{order:3;padding-bottom:0}
+  .hero .lead{order:4}
+  .hero-copy{display:contents}
+  .hero-grid > *{min-width:0}
+  .hero-pic figure{aspect-ratio:4/3.3}
+  .plan-card{position:relative;left:auto;bottom:auto;margin:-64px 16px 0 auto;width:min(330px,calc(100% - 32px))}
+}
+@media (max-width:600px){
+  .hero h1{font-size:2.12rem;line-height:1.05}
+  .proof{margin-top:16px;font-size:.92rem}
+  .doors{margin-top:20px}
+  .doors .btn{width:100%}
+  .hero .lead{margin-top:4px}
+}
+
+/* Trust strip */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}
+.trust ul{list-style:none;margin:0 auto;padding:0 var(--gut);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.trust li{padding:26px 24px;border-left:1px solid var(--line-2)}
+.trust li:first-child{border-left:0;padding-left:0}
+.trust b{display:block;font-family:var(--serif);font-weight:500;font-size:1.55rem;line-height:1.1;margin-bottom:4px}
+.trust span{color:var(--ink-2);font-size:.92rem;line-height:1.45;display:block}
+.trust .tbc{display:inline-block;color:var(--teal);font-size:.75rem;line-height:1.5;margin-top:6px}
+@media (max-width:900px){.trust ul{grid-template-columns:1fr 1fr}.trust li:nth-child(3){border-left:0;padding-left:0}.trust li:nth-child(n+3){border-top:1px solid var(--line-2)}}
+@media (max-width:520px){.trust ul{grid-template-columns:1fr}.trust li{border-left:0;padding:18px 0}.trust li+li{border-top:1px solid var(--line-2)}}
+
+/* Treatments and price list */
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(36px,4vw,56px)}
+@media (max-width:820px){.sec-head{grid-template-columns:1fr}}
+.treat{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(28px,4vw,56px);align-items:start}
+.feature{position:sticky;top:104px;background:var(--teal);color:var(--on-teal);border-radius:var(--r);overflow:hidden}
+.feature img{width:100%;aspect-ratio:4/3;object-fit:cover;background:#0b0b0b}
+.feature-body{padding:26px 28px 28px}
+.feature h3{font-size:1.85rem;margin-bottom:10px}
+.feature p{color:var(--on-teal-2)}
+.fp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 22px;padding-top:18px;border-top:1px solid rgba(243,237,227,.25)}
+.fp small{display:block;color:var(--on-teal-2);font-size:.8rem}
+.fp b{display:block;font-family:var(--serif);font-weight:500;font-size:1.75rem;line-height:1.15;color:var(--on-teal)}
+.fp .usp{display:block;white-space:nowrap;color:var(--on-teal-2);font-size:.8rem}
+.plist{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.pi{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.pi h3{font-size:1.42rem;line-height:1.2}
+.pi p{color:var(--ink-2);font-size:.95rem;margin-top:4px;max-width:46ch}
+.pi .trips{display:inline-flex;gap:6px;align-items:center;margin-top:8px;font-size:.84rem;color:var(--teal);font-weight:600}
+.pi .trips svg{width:16px;height:16px}
+.price{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.price .from{font-size:.78rem;color:var(--ink-2)}
+.price b{font-family:var(--serif);font-weight:500;font-size:1.55rem;line-height:1.1;white-space:nowrap}
+.price .per{font-size:.8rem;color:var(--ink-2);white-space:nowrap}
+.price .us{font-size:.84rem;color:var(--ink-2);white-space:nowrap}
+
+.save{display:inline-block;font-size:.76rem;font-weight:700;color:var(--teal);background:var(--tint);border-radius:99px;padding:2px 9px;margin-left:6px}
+.add{margin-top:10px;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);font-size:.86rem;font-weight:600;color:var(--teal);cursor:pointer}
+.add:hover{border-color:var(--teal)}
+.add svg{width:16px;height:16px}
+.call-req{margin-top:10px;font-size:.86rem;font-weight:600;color:var(--teal)}
+.fine{margin-top:20px;font-size:.84rem;color:var(--ink-2);max-width:70ch}
+@media (max-width:900px){.treat{grid-template-columns:1fr}.feature{position:relative;top:auto}}
+@media (max-width:560px){.pi{grid-template-columns:1fr}.price{align-items:flex-start;text-align:left;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}.price .from{width:100%}}
+
+/* Estimator */
+.est{background:var(--teal);color:var(--on-teal)}
+.est .lead{color:var(--on-teal-2)}
+.est-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.86fr);gap:clamp(28px,4vw,64px);align-items:start}
+.grp+.grp{margin-top:30px}
+.grp h3{font-size:1.3rem;margin-bottom:6px;color:var(--on-teal)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(243,237,227,.18)}
+.row .nm{font-weight:600}
+.row .meta{font-size:.86rem;color:var(--on-teal-2)}
+.step{display:flex;align-items:center;gap:4px;background:rgba(0,0,0,.16);border-radius:99px;padding:4px}
+.step button{width:44px;height:44px;border-radius:99px;border:0;background:transparent;color:var(--on-teal);cursor:pointer;display:grid;place-items:center}
+.step button:hover:not(:disabled){background:rgba(243,237,227,.14)}
+.step button:disabled{opacity:.35;cursor:not-allowed}
+.step output{min-width:2.2ch;text-align:center;font-weight:700;font-size:1.05rem}
+.row.on .nm::after{content:"";display:inline-block;width:7px;height:7px;border-radius:99px;background:var(--on-teal-2);margin-left:8px;vertical-align:.15em}
+.sheet{position:sticky;top:104px;background:var(--paper);color:var(--ink);border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);padding:30px 30px 26px;}
+.sheet-h{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.sheet-h h3{font-size:1.75rem}
+.sheet-h .small{color:var(--ink-2);text-align:right}
+.lines{list-style:none;margin:0;padding:6px 0 0;min-height:64px}
+.lines li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;padding:10px 0;border-bottom:1px dotted var(--line)}
+.lines li small{grid-column:1;color:var(--ink-2);font-size:.82rem}
+.lines li b{grid-row:1/3;grid-column:2;align-self:center;font-weight:600;white-space:nowrap}
+.lines li.flash{animation:flash 1.2s ease-out}
+@keyframes flash{from{background:var(--tint)}to{background:transparent}}
+.empty{padding:18px 0;color:var(--ink-2)}
+.tot{margin-top:12px}
+.tot div{display:flex;justify-content:space-between;gap:12px;padding:8px 0}
+.tot .t1{border-top:2px solid var(--ink);font-weight:700;font-size:1.06rem}
+.tot .t2{color:var(--ink-2)}
+.tot .t3{align-items:baseline;border-top:1px solid var(--line);margin-top:4px;padding-top:12px}
+.tot .t3 b{font-family:var(--serif);font-weight:500;font-size:2.3rem;line-height:1;color:var(--teal);white-space:nowrap}
+.tot span[id]{white-space:nowrap}.nw{white-space:nowrap}
+@media (max-width:420px){.tot .t3{flex-direction:column;align-items:flex-start;gap:8px}.pct{margin-left:6px}}
+.pct{font-weight:700;color:var(--teal);background:var(--tint);border-radius:99px;padding:3px 10px;font-size:.86rem;margin-left:8px;vertical-align:.3em;white-space:nowrap}
+.note{margin-top:14px;font-size:.84rem;color:var(--ink-2);font-style:italic}
+.sheet .btn{width:100%;margin-top:12px}
+.sheet .btn+.btn{margin-top:10px}
+.est-fine{margin-top:22px;font-size:.84rem;color:var(--on-teal-2)}
+.est-fine a{color:var(--on-teal)}
+@media (max-width:900px){.est-grid{grid-template-columns:1fr}.sheet{position:relative;top:auto}}
+@media (max-width:420px){.sheet{padding:24px 18px 20px}.sheet-h{flex-direction:column}.sheet-h .small{text-align:left}}
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:90;display:none;align-items:center;justify-content:space-between;gap:12px;background:var(--ink);color:var(--on-teal);border-radius:16px;padding:12px 12px 12px 18px;box-shadow:0 16px 30px -12px rgba(0,0,0,.5);transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.mbar.show{transform:none}
+.mbar small{display:block;color:var(--on-teal-2);font-size:.78rem}
+.mbar b{font-size:1.05rem}
+.mbar .btn{min-height:44px;padding:0 16px;font-size:.9rem}
+@media (max-width:900px){.mbar{display:flex}}
+
+/* Doctors */
+.docs-pic{margin:0 0 clamp(36px,4vw,56px);border-radius:var(--r);overflow:hidden;position:relative}
+.docs-pic img{width:100%;aspect-ratio:16/7.2;object-fit:cover;object-position:50% 38%}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,64px)}
+.doc{display:grid;grid-template-columns:132px minmax(0,1fr);gap:24px;align-items:start}
+.doc img{width:132px;height:160px;object-fit:cover;object-position:50% 20%;border-radius:12px;background:var(--sand-2)}
+.doc h3{font-size:1.7rem}
+.doc .focus{color:var(--teal);font-weight:600;margin-top:6px}
+.doc dl{margin:16px 0 0;display:grid;gap:10px}
+.doc dt{font-size:.8rem;font-weight:700;color:var(--ink-2)}
+.doc dd{margin:2px 0 0;font-size:.95rem}
+@media (max-width:900px){.docs{grid-template-columns:1fr}.docs-pic img{aspect-ratio:4/3}}
+@media (max-width:460px){.doc{grid-template-columns:1fr}.doc img{width:110px;height:132px}}
+
+/* Technology */
+.tech{background:var(--sand-2)}
+.tech-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,4vw,64px);align-items:start}
+.tech-pics{display:grid;grid-template-columns:1.45fr 1fr;gap:14px}
+.tech-pics figure{margin:0}
+.tech-pics img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);aspect-ratio:3/3.6}
+.tech-pics figcaption{font-size:.8rem;color:var(--ink-2);margin-top:8px}
+.mach{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.mach li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
+.mach .ic{width:44px;height:44px;border-radius:12px;background:var(--paper);display:grid;place-items:center;color:var(--teal)}
+.mach .ic svg{width:24px;height:24px}
+.mach h3{font-size:1.35rem}
+.mach p{color:var(--ink-2);font-size:.97rem;margin-top:4px}
+@media (max-width:900px){.tech-grid{grid-template-columns:1fr}}
+
+/* Case */
+.case-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
+.xr{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:#0c0f0f;padding:10px;border-radius:var(--r)}
+.xr figure{margin:0;position:relative}
+.xr img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.xr figcaption{position:absolute;left:10px;top:10px;background:rgba(255,253,248,.92);color:var(--ink);font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:99px}
+.case-grid .fine{margin-top:16px}
+@media (max-width:900px){.case-grid{grid-template-columns:1fr}}
+@media (max-width:460px){.xr{grid-template-columns:1fr}}
+
+/* Reviews */
+.rev{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rev-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.big5{font-family:var(--serif);font-size:clamp(4.5rem,9vw,6rem);line-height:.9;letter-spacing:-.03em;font-weight:400}
+.rev .stars svg{width:24px;height:24px}
+.rev .rq{margin:0;font-family:var(--serif);font-size:clamp(1.6rem,2.6vw,2.25rem);line-height:1.3;letter-spacing:-.01em;text-wrap:balance}
+.rev .src{margin-top:14px;color:var(--ink-2);font-size:.92rem}
+@media (max-width:700px){.rev-grid{grid-template-columns:1fr}}
+
+/* Trip */
+.road{margin:0 0 clamp(36px,4vw,56px);position:relative;border-radius:var(--r);overflow:hidden}
+.road img{width:100%;aspect-ratio:16/7;object-fit:cover;object-position:50% 30%}
+.road .cap{top:auto;bottom:14px}
+@media (max-width:600px){.hero-pic .cap{display:none}}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));position:relative;counter-reset:s}
+.route::before,.route::after{content:"";position:absolute;left:7%;right:7%;top:15px;height:3px;border-radius:3px}
+.route::before{background:var(--line)}
+.route::after{background:var(--teal);transform-origin:left;transform:scaleX(var(--p,1));transition:transform 2.4s cubic-bezier(.3,.7,.2,1)}
+.route.pre::after{--p:0}
+.route li{position:relative;text-align:center;padding:0 6px}
+.dot{width:33px;height:33px;margin:0 auto 14px;border-radius:99px;background:var(--sand);border:3px solid var(--teal);position:relative;z-index:1;display:grid;place-items:center}
+.dot::after{content:"";width:9px;height:9px;border-radius:99px;background:var(--teal)}
+.route li:last-child .dot{background:var(--teal);border-color:var(--teal)}
+.route li:last-child .dot::after{background:var(--gold);width:11px;height:11px}
+.route h3{font-family:var(--sans);font-size:.98rem;font-weight:700;letter-spacing:0;line-height:1.3}
+.route p{font-size:.84rem;color:var(--ink-2);margin-top:4px;line-height:1.45}
+.line-tag{position:absolute;top:-30px;left:100%;transform:translateX(-50%);display:flex;font-size:.7rem;font-weight:700;letter-spacing:.06em;border-radius:99px;overflow:hidden;z-index:2;white-space:nowrap}
+.line-tag span{padding:3px 9px;background:var(--ink);color:var(--on-teal)}
+.line-tag span+span{background:var(--teal-3)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(48px,5vw,72px);padding-top:32px;border-top:1px solid var(--line)}
+.facts h3{font-size:1.35rem;margin-bottom:8px}
+.facts p,.facts li{color:var(--ink-2);font-size:.95rem}
+.facts ul{margin:0;padding-left:18px}
+.checked{margin-top:22px;font-size:.84rem;color:var(--ink-2)}
+@media (max-width:900px){
+  .route{grid-template-columns:1fr;gap:0;padding-left:0}
+  .route::before,.route::after{left:15px;right:auto;top:16px;bottom:16px;width:3px;height:auto}
+  .route::after{transform-origin:top;transform:scaleY(var(--p,1))}
+  .route li{display:grid;grid-template-columns:33px minmax(0,1fr);gap:16px;text-align:left;padding:0 0 22px}
+  .dot{margin:0}
+  .line-tag{position:relative;top:auto;left:auto;transform:none;grid-column:2;justify-self:start;margin:14px 0 0;width:max-content}
+  .route li.border{padding-bottom:10px}
+  .facts{grid-template-columns:1fr}
+  .road img{aspect-ratio:16/9}
+}
+
+/* Questions */
+.qa-grid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px);align-items:start}
+.qa-side{position:sticky;top:104px}
+.qa-side p{margin-top:16px}
+.qa-side .btn{margin-top:22px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px 0;font-family:var(--serif);font-size:1.35rem;line-height:1.25}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:36px;height:36px;border-radius:99px;border:1.5px solid var(--line);display:grid;place-items:center;transition:transform .3s,background-color .2s}
+details[open] summary .pm{transform:rotate(45deg);background:var(--tint);border-color:var(--tint)}
+details .ans{padding:0 56px 24px 0;color:var(--ink-2)}
+details .ans p+p{margin-top:10px}
+@media (max-width:900px){.qa-grid{grid-template-columns:1fr}.qa-side{position:relative;top:auto}details .ans{padding-right:0}}
+
+/* Closing doors */
+.close{position:relative;background:var(--teal-2);color:var(--on-teal);overflow:hidden}
+.close .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 40%;z-index:0}
+.close::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(9,58,56,.97) 0%,rgba(9,58,56,.92) 42%,rgba(9,58,56,.5) 100%)}
+.close .wrap{position:relative;z-index:2}
+@media (max-width:700px){.close::after{background:rgba(9,58,56,.9)}}
+.close h2{font-size:clamp(2.4rem,5vw,4.2rem);max-width:16ch}
+.close .lead{color:var(--on-teal-2);margin-top:18px}
+.close .doors{margin-top:34px}
+
+/* Footer */
+.ftr{background:var(--ink);color:#CFD8D4;padding:64px 0 48px;font-size:.95rem}
+.ftr-grid{display:grid;grid-template-columns:1.2fr 1.45fr 1fr .8fr;gap:36px}
+.ftr .logo b{color:#F3EDE3}.ftr .logo small{color:#9FB0AA}
+.ftr h3{font-family:var(--sans);font-size:.82rem;font-weight:700;letter-spacing:.04em;color:#F3EDE3;margin-bottom:12px}
+.ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ftr a{color:#E7EDEA}
+.hours{display:grid;grid-template-columns:auto auto;justify-content:start;gap:4px 18px}
+.hours span{white-space:nowrap}
+.ftr-note{margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;color:#9FB0AA;display:grid;gap:6px}
+@media (max-width:1100px){.ftr-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){.ftr{padding-bottom:120px}}
+@media (max-width:520px){.ftr-grid{grid-template-columns:1fr}}
+
+/* Video bubble and drawer */
+.bubble{position:fixed;right:20px;bottom:20px;z-index:95;display:flex;align-items:center;gap:12px;border:0;background:transparent;padding:0;cursor:pointer;transition:bottom .35s cubic-bezier(.2,.8,.2,1)}
+.bubble .lbl{background:var(--paper);color:var(--ink);font-weight:600;font-size:.92rem;padding:11px 16px;border-radius:99px;box-shadow:var(--shadow);opacity:0;transform:translateX(10px);transition:opacity .25s,transform .25s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.bubble:hover .lbl,.bubble:focus-visible .lbl{opacity:1;transform:none}
+.bubble .av{width:80px;height:80px;border-radius:99px;overflow:hidden;border:3px solid var(--paper);box-shadow:var(--shadow);position:relative;background:var(--teal)}
+.bubble .av img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.bubble.away{opacity:0;transform:translateY(16px);pointer-events:none}
+.bubble{transition:bottom .35s cubic-bezier(.2,.8,.2,1),opacity .3s,transform .3s}
+@media (max-width:900px){.bubble .lbl{display:none}.bubble .av{width:64px;height:64px}.bubble{right:14px;bottom:14px}body.bar-on .bubble{bottom:92px}}
+.scrim{position:fixed;inset:0;background:rgba(23,35,33,.45);z-index:240;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);z-index:250;background:var(--paper);box-shadow:-20px 0 50px -20px rgba(0,0,0,.4);transform:translateX(105%);transition:transform .4s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.dr-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding:26px 28px 18px;border-bottom:1px solid var(--line)}
+.dr-head h2{font-size:1.85rem}
+.dr-head p{margin-top:6px;color:var(--ink-2);font-size:.95rem}
+.x{flex:none;width:44px;height:44px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);display:grid;place-items:center;cursor:pointer}
+.dr-body{padding:22px 28px 28px;overflow-y:auto;flex:1}
+.fld{display:grid;gap:6px;margin-bottom:16px}
+.fld label,.fld .lab{font-weight:600;font-size:.93rem}
+.fld input[type=text],.fld input[type=email],.fld input[type=tel],.fld select,.fld textarea{width:100%;min-height:50px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:16px}
+.fld textarea{min-height:96px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px var(--tint)}
+.fld .err{color:#A3361E;font-size:.85rem;display:none}
+.fld.bad input{border-color:#A3361E}
+.fld.bad .err{display:block}
+.drop{border:1.5px dashed var(--teal);border-radius:14px;padding:18px;text-align:center;background:var(--sand);cursor:pointer;position:relative}
+.drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.drop b{color:var(--teal)}
+.drop small{display:block;color:var(--ink-2);margin-top:4px}
+.files{list-style:none;margin:8px 0 0;padding:0;font-size:.88rem;color:var(--ink-2)}
+.chk{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;align-items:start;font-size:.92rem;margin:6px 0 18px}
+.chk input{width:22px;height:22px;accent-color:var(--teal);margin-top:1px}
+.dr-body .btn{width:100%}
+.done{display:none;text-align:left}
+.done.show{display:block}
+.done h3{font-size:1.8rem;margin:10px 0 10px}
+.done .seal{width:56px;height:56px;border-radius:99px;background:var(--tint);color:var(--teal);display:grid;place-items:center}
+.done .seal svg{width:28px;height:28px}
+@media (max-width:600px){
+  .drawer{top:auto;width:100%;height:92vh;border-radius:20px 20px 0 0;transform:translateY(105%)}
+  .drawer.open{transform:none}
+  .dr-head{padding:22px 20px 14px}.dr-body{padding:18px 20px 24px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}.route.pre::after{--p:1}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3l1.6 4.2-2 1.4a11 11 0 0 0 7.3 7.3l1.4-2 4.2 1.6v3a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 3 5.6a2 2 0 0 1 2-2.1Z"/></symbol>
+  <symbol id="i-xray" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M8.5 9.5c0 3 1 5.5 2 5.5s.6-2.5 1.5-2.5.5 2.5 1.5 2.5 2-2.5 2-5.5c0-1.4-1-2-2-2-.9 0-1.4.6-1.5.6s-.6-.6-1.5-.6c-1 0-2 .6-2 2Z"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  <symbol id="i-trip" viewBox="0 0 24 24"><circle cx="6" cy="6.5" r="2"/><circle cx="18" cy="17.5" r="2"/><path d="M8 6.5h6.5a3.5 3.5 0 0 1 0 7h-5a3.5 3.5 0 0 0 0 7H16"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path d="M8.5 10c0 3.5 1.2 6 2.2 6 .9 0 .5-3 1.3-3s.4 3 1.3 3c1 0 2.2-2.5 2.2-6 0-1.5-1-2.3-2.1-2.3-.9 0-1.2.6-1.4.6s-.5-.6-1.4-.6c-1.1 0-2.1.8-2.1 2.3Z"/></symbol>
+  <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 3.5 19.5 7.7v8.6L12 20.5l-7.5-4.2V7.7Z"/><path d="M4.5 7.7 12 12l7.5-4.3M12 12v8.5"/></symbol>
+  <symbol id="i-laser" viewBox="0 0 24 24"><path d="M4 20 13.5 10.5"/><path d="m12 9 3 3 4.5-4.5-3-3Z"/><path d="M7 7l1.2 1.2M4.5 12H6M12 4.5V6"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M7.5 5c-2 0-3 1.6-3 3.6 0 3.2 1.3 10.4 3.2 10.4 1.6 0 1.2-4.6 2.6-4.6h3.4c1.4 0 1 4.6 2.6 4.6 1.9 0 3.2-7.2 3.2-10.4 0-2-1-3.6-3-3.6-1.7 0-2.6 1-4.5 1S9.2 5 7.5 5Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8Z"/></symbol>
+</svg>
+
+<header class="hdr" id="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="St. Thomas Dental Center, home">
+      <img src="img/logo-mark.png" alt="" width="44" height="44">
+      <span><b>St. Thomas</b><small>DENTAL CENTER</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About Us</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#technology">Technology</a>
+      <a href="#trip">Location and Border Crossing</a>
+    </nav>
+    <div class="hdr-doors">
+      <a class="btn btn-line" href="#estimator">Prices</a>
+      <a class="btn btn-primary" href="tel:+19285542060" aria-label="Call Us, (928) 554-2060"><svg class="i"><use href="#i-phone"/></svg><span>Call Us<span class="call-num"> · (928) 554-2060</span></span></a>
+    </div>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu" data-menu-open><svg class="i"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="menu-top">
+    <a class="logo" href="#top" data-menu-close><img src="img/logo-mark.png" alt="" width="36" height="36"><span><b>St. Thomas</b><small>DENTAL CENTER</small></span></a>
+    <button class="x" type="button" aria-label="Close menu" data-menu-close><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+  <a class="big" href="#treatments" data-menu-close>Treatments and prices</a>
+  <a class="big" href="#estimator" data-menu-close>Your estimate</a>
+  <a class="big" href="#about" data-menu-close>About Us</a>
+  <a class="big" href="#doctors" data-menu-close>Doctors</a>
+  <a class="big" href="#technology" data-menu-close>Technology</a>
+  <a class="big" href="#trip" data-menu-close>Location and Border Crossing</a>
+  <a class="big" href="#questions" data-menu-close>Questions</a>
+  <a class="btn btn-primary" href="tel:+19285542060"><svg class="i"><use href="#i-phone"/></svg>Call Us · (928) 554-2060</a>
+</div>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div>
+        <h1>Dental implants and full restorations in Los Algodones, <em>explained before you cross.</em></h1>
+        <p class="proof">
+          <span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+          <b>5.0 on Google</b><span>220 reviews</span><span class="d">checked 30 November 2026</span>
+        </p>
+        <div class="doors">
+          <button class="btn btn-primary" type="button" data-drawer><svg class="i"><use href="#i-xray"/></svg>Send your X-ray for a free review</button>
+          <a class="btn btn-line" href="#estimator"><svg class="i"><use href="#i-calc"/></svg>See your price</a>
+        </div>
+      </div>
+      <p class="lead">Your price, your plan, your trip and your doctor, in plain words. Most treatments on the clinic's list cost 60 to 85% less than the US price for the same work, a few minutes' walk from the Andrade crossing near Yuma.</p>
+    </div>
+    <div class="hero-pic">
+      <figure>
+        <img src="img/hero.jpg" alt="Dr. Edgar S. Pelayo takes a 3D scan of a patient's teeth while a colleague watches, in a treatment room at St. Thomas Dental Center" width="1600" height="1068" fetchpriority="high">
+      </figure>
+      <span class="cap">At the clinic, Los Algodones</span>
+      <div class="plan-card" aria-label="Example price">
+        <p class="pc-h">All-on-4, one arch</p>
+        <div class="pc-row"><span>St. Thomas</span><span>USD 7,200</span></div>
+        <div class="pc-row"><span>US price, same work</span><span>USD 25,000</span></div>
+        <div class="pc-save"><span>You save</span><b>USD 17,800</b></div>
+        <p class="pc-foot">71% less. From the clinic's published price list.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust" id="about" aria-label="Why patients choose St. Thomas">
+  <ul class="wrap">
+    <li><b>Two named doctors</b><span>Dr. Edgar S. Pelayo and Dr. Nalleley Acosta, in practice since 2010</span></li>
+    <li><b>Our own lab</b><span>Plus a 3D CBCT scanner, an intraoral scanner and a laser, all on site</span></li>
+    <li><b>Met at the border</b><span>A team member meets you after the crossing and walks you in.<span class="tbc">meeting point to confirm</span></span></li>
+    <li><b>Financing</b><span>Pay over time with CareCredit, a US healthcare credit card</span></li>
+  </ul>
+</section>
+
+<section class="band" id="treatments">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2">What each treatment costs, <em>next to the US price</em></h2>
+      <p class="lead">Nine treatments, each priced by its own unit: per tooth, per arch or per quarter of the mouth. Add any of them to your estimate.</p>
+    </div>
+    <div class="treat">
+      <article class="feature">
+        <img src="img/full-arch.jpg" alt="A full arch of fixed teeth on implants, made for an All-on-4 patient" width="1200" height="1200" loading="lazy">
+        <div class="feature-body">
+          <h3>All-on-4 and All-on-6</h3>
+          <p>A full arch of fixed teeth on four or six implants. The back implants are tilted, which often avoids a bone graft. Temporary teeth often go in the same day when the bone allows.</p>
+          <div class="fp">
+            <div><small>All-on-4, per arch</small><b>USD 7,200</b><span class="usp">US price USD 25,000</span></div>
+            <div><small>All-on-6, per arch</small><b>USD 8,250</b><span class="usp">US price USD 27,000</span></div>
+          </div>
+          <button class="btn btn-paper" type="button" data-add="allon4"><svg class="i"><use href="#i-plus"/></svg>Add All-on-4 to my estimate</button>
+        </div>
+      </article>
+      <div>
+        <ul class="plist">
+          <li class="pi">
+            <div><h3>Dental implants</h3><p>A titanium post placed in the jawbone as a new root, with a crown on top.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>Usually two trips, 3 to 9 months apart</span></div>
+            <div class="price"><span class="from">from</span><b>USD 750</b><span class="per">per tooth, crown USD 600</span><span class="us">US price USD 1,900<span class="save">−61%</span></span><button class="add" type="button" data-add="implant"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+          <li class="pi">
+            <div><h3>Teeth in a day</h3><p>Fixed temporary teeth fitted the day the implants go in, when the implants are stable enough.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>One surgery visit, a later visit for final teeth</span></div>
+            <div class="price"><span class="from">price</span><b>On request</b><a class="call-req" href="tel:+19285542060">Call Us · (928) 554-2060</a></div>
+          </li>
+          <li class="pi">
+            <div><h3>Dentures and snap-on dentures</h3><p>A removable set of teeth. A snap-on denture clips onto two or four implants so it does not slip.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>Several short visits; snap-on adds implant healing</span></div>
+            <div class="price"><span class="from">snap-on, two implants</span><b>USD 2,700</b><span class="per">per arch, full denture USD 300</span><span class="us">US price USD 7,400<span class="save">−64%</span></span><button class="add" type="button" data-add="snap2"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+          <li class="pi">
+            <div><h3>Crowns and bridges</h3><p>A cap over a damaged tooth, often zirconia, milled from one block. A bridge joins crowns to replace a missing tooth.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>Usually a few days, faster with our own lab</span></div>
+            <div class="price"><span class="from">zirconia crown</span><b>USD 380</b><span class="per">per tooth</span><span class="us">US price USD 1,800<span class="save">−79%</span></span><button class="add" type="button" data-add="zirconia"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+          <li class="pi">
+            <div><h3>Veneers</h3><p>A thin porcelain shell bonded to the front of a tooth to change its shape or color.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>Usually one trip of several days</span></div>
+            <div class="price"><span class="from">porcelain veneer</span><b>USD 330</b><span class="per">per tooth</span><span class="us">US price USD 1,700<span class="save">−81%</span></span><button class="add" type="button" data-add="veneer"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+          <li class="pi">
+            <div><h3>Root canal</h3><p>Cleaning out the infected inside of a tooth and sealing it, often followed by a crown.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>One or two visits</span></div>
+            <div class="price"><span class="from">from</span><b>USD 200</b><span class="per">per tooth</span><span class="us">US price USD 1,300<span class="save">−85%</span></span><button class="add" type="button" data-add="rootcanal"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+          <li class="pi">
+            <div><h3>Bone graft and sinus lift</h3><p>Adding bone where it is too thin for an implant. A sinus lift adds bone under the sinus in the upper jaw.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>Months of healing before the implant goes in</span></div>
+            <div class="price"><span class="from">bone graft</span><b>USD 650</b><span class="per">per site, sinus lift USD 850</span><span class="us">US price USD 1,800<span class="save">−64%</span></span><button class="add" type="button" data-add="graft"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+          <li class="pi">
+            <div><h3>Laser care and deep cleaning</h3><p>Gum treatment with a dental laser. A deep cleaning removes buildup under the gums, one quarter of the mouth at a time.</p><span class="trips"><svg class="i"><use href="#i-trip"/></svg>Usually one visit</span></div>
+            <div class="price"><span class="from">deep cleaning</span><b>USD 125</b><span class="per">per quadrant</span><span class="us">US price USD 650<span class="save">−81%</span></span><button class="add" type="button" data-add="deepclean"><svg class="i"><use href="#i-plus"/></svg>Add</button></div>
+          </li>
+        </ul>
+        <p class="fine">Prices and US prices from the clinic's current published quote list (sttdentalmexico.com/free-quote, read 7 December 2026). The clinic confirms every price before launch; your final price comes after an exam.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band est" id="estimator" aria-labelledby="est-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2" id="est-h">See your price, <em>line by line</em></h2>
+      <p class="lead">Choose what your dentist at home suggested. Your plan updates as you go, next to the US price for the same work. We started a sample plan; change any line.</p>
+    </div>
+    <div class="est-grid">
+      <div id="chooser"></div>
+      <aside class="sheet" aria-labelledby="sheet-h">
+        <div class="sheet-h">
+          <h3 id="sheet-h">Your estimate</h3>
+          <p class="small">Prepared <span id="today"></span><br>St. Thomas Dental Center</p>
+        </div>
+        <ul class="lines" id="lines"></ul>
+        <div class="tot" aria-live="polite">
+          <div class="t1"><span>St. Thomas total</span><span id="t-st">USD 3,270</span></div>
+          <div class="t2"><span>US price, same work</span><span id="t-us">USD 12,300</span></div>
+          <div class="t3"><span>You save <span class="pct" id="t-pct">73% less</span></span><b id="t-save">USD 9,030</b></div>
+        </div>
+        <p class="note">An estimate. Your final plan and price come after an exam at the clinic, reviewed by your doctor.</p>
+        <button class="btn btn-primary" type="button" data-drawer data-plan><svg class="i"><use href="#i-xray"/></svg>Send this plan for a free case review</button>
+        <a class="btn btn-line" href="tel:+19285542060"><svg class="i"><use href="#i-phone"/></svg>Call Us · (928) 554-2060</a>
+      </aside>
+    </div>
+    <p class="est-fine">Your choices stay in this page. Nothing is saved or sent until you choose to send it.</p>
+  </div>
+</section>
+
+<section class="band" id="doctors">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2">Your doctors, <em>by name</em></h2>
+      <p class="lead">Two dentists, both trained at the Universidad Autónoma de Sinaloa and in practice since 2010. You meet the doctor who plans your treatment before anything begins.</p>
+    </div>
+    <figure class="docs-pic">
+      <img src="img/doctors.jpg" alt="Dr. Edgar S. Pelayo and Dr. Nalleley Acosta in the clinic's reception, in front of the St. Thomas logo" width="1200" height="801" loading="lazy">
+      <span class="cap">Dr. Pelayo and Dr. Acosta</span>
+    </figure>
+    <div class="docs">
+      <article class="doc">
+        <img src="img/dr-pelayo.jpg" alt="Portrait of Dr. Edgar S. Pelayo" width="900" height="900" loading="lazy">
+        <div>
+          <h3>Dr. Edgar S. Pelayo, DDS</h3>
+          <p class="focus">Implants, prosthetics and full restorations</p>
+          <dl>
+            <div><dt>Degree</dt><dd>Universidad Autónoma de Sinaloa</dd></div>
+            <div><dt>Further training</dt><dd>Immediate implant loading in Peru, cosmetic dentistry in Brazil, buccal anesthesia at the Universidad Católica de Valencia, Spain</dd></div>
+            <div><dt>In practice</dt><dd>Since 2010</dd></div>
+          </dl>
+        </div>
+      </article>
+      <article class="doc">
+        <img src="img/dr-acosta.jpg" alt="Portrait of Dr. Nalleley Acosta" width="900" height="900" loading="lazy">
+        <div>
+          <h3>Dr. Nalleley Acosta, DDS</h3>
+          <p class="focus">Gentle extractions and root canals</p>
+          <dl>
+            <div><dt>Degrees</dt><dd>DDS and BS, Universidad Autónoma de Sinaloa</dd></div>
+            <div><dt>Further training</dt><dd>Cosmetic dentistry in Brazil, extraction in Spain, root canal therapy in Mexico</dd></div>
+            <div><dt>Memberships</dt><dd>American Dental Association, Academy of General Dentistry</dd></div>
+          </dl>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band tech" id="technology">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2">What our machines <em>do for you</em></h2>
+      <p class="lead">Your plan starts with a 3D picture of your mouth, so the doctor can show you what will happen before it happens.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-pics">
+        <figure><img src="img/scanner-screen.jpg" alt="The intraoral scanner's 3D model of a patient's teeth on screen at the clinic" width="1200" height="801" loading="lazy"><figcaption>A 3D model from the intraoral scanner</figcaption></figure>
+        <figure><img src="img/plan-screen.jpg" alt="Dr. Pelayo and Dr. Acosta review a 3D model of a patient's teeth on screen" width="1000" height="1498" loading="lazy"><figcaption>Planning a case together</figcaption></figure>
+      </div>
+      <ul class="mach">
+        <li><span class="ic"><svg class="i"><use href="#i-cube"/></svg></span><div><h3>3D CBCT scan</h3><p>A 3D X-ray of your jaw. Your doctor sees the bone and the nerves before placing an implant, so the plan is more exact.</p></div></li>
+        <li><span class="ic"><svg class="i"><use href="#i-scan"/></svg></span><div><h3>Intraoral scanner</h3><p>A small camera that makes a 3D model of your teeth, instead of a mouthful of impression paste.</p></div></li>
+        <li><span class="ic"><svg class="i"><use href="#i-laser"/></svg></span><div><h3>Laser</h3><p>Used for gum care, often with less bleeding and quicker healing.</p></div></li>
+        <li><span class="ic"><svg class="i"><use href="#i-lab"/></svg></span><div><h3>In-house lab</h3><p>Crowns designed on a computer and milled at the clinic, so you wait days, not weeks.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="cases">
+  <div class="wrap case-grid">
+    <div>
+      <h2 class="h2">One real case, <em>before and after</em></h2>
+      <p class="lead" style="margin-top:18px">A root canal on a lower molar. The infected canals were cleaned, filled and sealed, and the tooth was kept.</p>
+      <p class="fine">X-rays from the clinic's current website. Smile photos of other patients appear here only with their written consent.</p>
+    </div>
+    <div class="xr">
+      <figure><img src="img/xray-before.jpg" alt="X-ray before treatment: a lower molar with untreated root canals" width="600" height="450" loading="lazy"><figcaption>Before</figcaption></figure>
+      <figure><img src="img/xray-after.jpg" alt="X-ray after treatment: the same molar with its root canals filled and a crown on top" width="600" height="450" loading="lazy"><figcaption>After</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band rev" aria-label="Reviews">
+  <div class="wrap rev-grid">
+    <div>
+      <div class="big5">5.0</div>
+      <span class="stars" aria-label="5 out of 5 stars"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+    </div>
+    <div>
+      <p class="rq">Read all 220 reviews on Google, in patients' own words.</p>
+      <p class="src">Rating checked 30 November 2026. <a href="https://www.google.com/maps?cid=15325582486506054939">Read them on Google</a>. On the finished site, a few reviews are quoted here, each with the patient's permission.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="trip">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="h2">Your trip, <em>from Yuma to our door</em></h2>
+      <p class="lead">Park on the US side, walk across the border, and a team member meets you. Most patients drive in from Yuma, about half an hour away.<span class="tbc">to confirm</span></p>
+    </div>
+    <figure class="road">
+      <img src="img/border.jpg" alt="The vehicle gate of the Los Algodones port of entry, with signs reading Puerto Fronterizo Los Algodones B.C. Mexico and Nothing to declare, and shops beyond" width="1216" height="900" loading="lazy">
+      <span class="cap">The port of entry into Los Algodones</span>
+    </figure>
+    <ol class="route" id="route">
+      <li><span class="dot"></span><div><h3>Yuma, Arizona</h3><p>Arizona time all year</p></div></li>
+      <li><span class="dot"></span><div><h3>Interstate 8 west</h3><p>Into California</p></div></li>
+      <li><span class="dot"></span><div><h3>State Route 186</h3><p>About 2 miles south to Andrade</p></div></li>
+      <li class="border"><span class="dot"></span><div><h3>Andrade parking</h3><p>Quechan Tribe lot, 7 a.m. to 11 p.m. Arizona time</p></div><span class="line-tag" aria-label="Border: United States to Mexico"><span>US</span><span>MEXICO</span></span></li>
+      <li><span class="dot"></span><div><h3>Walk across</h3><p>The port is listed open 6 a.m. to 10 p.m.</p></div></li>
+      <li><span class="dot"></span><div><h3>We meet you</h3><p>A team member walks you in <span class="tbc">to confirm</span></p></div></li>
+      <li><span class="dot"></span><div><h3>Our door</h3><p>Calle 2 #125, Los Algodones</p></div></li>
+    </ol>
+    <div class="facts">
+      <div><h3>Parking</h3><p>The Quechan Tribe runs the Andrade lot, open 7 a.m. to 11 p.m. Arizona time, with a daily fee. Overnight parking is allowed for up to 3 days.</p></div>
+      <div><h3>The clocks</h3><p>Yuma keeps Arizona time all year. From early November to early March, Los Algodones is one hour behind Yuma. Our hours are in Pacific time.</p></div>
+      <div><h3>Coming back</h3><ul><li>US adults: passport, passport card, enhanced driver's license, or SENTRI, NEXUS or FAST</li><li>Canadian adults: passport, enhanced driver's license, or NEXUS, SENTRI or FAST</li><li>Children under 16 by land: a birth certificate</li></ul></div>
+    </div>
+    <p class="checked">Border facts checked 4 December 2026. Rules and hours change; check <a href="https://bwt.cbp.gov/">live border wait times</a> before you travel.</p>
+  </div>
+</section>
+
+<section class="band tech" id="questions">
+  <div class="wrap qa-grid">
+    <div class="qa-side">
+      <h2 class="h2">Questions patients <em>ask first</em></h2>
+      <p class="muted">Not here? Call us. The team replies within one working day.</p>
+      <a class="btn btn-primary" href="tel:+19285542060"><svg class="i"><use href="#i-phone"/></svg>Call Us · (928) 554-2060</a>
+    </div>
+    <div>
+      <details open><summary>How many trips will I need?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><div class="ans"><p>It depends on the treatment. An implant usually takes two trips: placement, then 3 to 9 months of healing before the final crown. All-on-4 often gives you temporary teeth on the first visit, with final teeth after healing. Crowns take a few days, and veneers one trip of several days.</p></div></details>
+      <details><summary>Is the price on this page my final price?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><div class="ans"><p>No. It is an estimate from the clinic's published list. Your final plan and price come after an exam and a 3D scan at the clinic, and your doctor reviews it with you before any work starts.</p></div></details>
+      <details><summary>How do I pay?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><div class="ans"><p>At the clinic, once you have agreed your plan. This website never takes a payment or a deposit. Financing is available through CareCredit.</p></div></details>
+      <details><summary>Is there a warranty?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><div class="ans"><p>Yes. Your written plan includes the clinic's warranty for each treatment. <span class="tbc">terms to confirm</span></p></div></details>
+      <details><summary>Do I need a passport to come back?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><div class="ans"><p>US adults need a passport, passport card, enhanced driver's license or a trusted traveler card such as SENTRI, NEXUS or FAST. Canadian adults need a passport, an enhanced driver's license, or NEXUS, SENTRI or FAST.</p></div></details>
+      <details><summary>What if something feels wrong after I get home?<span class="pm"><svg class="i"><use href="#i-plus"/></svg></span></summary><div class="ans"><p>Call us. A doctor reviews what you describe, and the team replies within one working day. Return visits are part of your plan.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="band close" aria-labelledby="close-h">
+  <img class="bg" src="img/room.jpg" alt="" width="1200" height="801" loading="lazy">
+  <div class="wrap">
+    <h2 id="close-h">Know your price <em>before you cross.</em></h2>
+    <p class="lead">Send your X-ray for a free review by a doctor, build your estimate, or call us. Every path ends with a person at the clinic.</p>
+    <div class="doors">
+      <button class="btn btn-paper" type="button" data-drawer><svg class="i"><use href="#i-xray"/></svg>Send your X-ray</button>
+      <a class="btn btn-ghost" href="#estimator"><svg class="i"><use href="#i-calc"/></svg>See your price</a>
+      <a class="btn btn-ghost" href="tel:+19285542060"><svg class="i"><use href="#i-phone"/></svg>Call Us · (928) 554-2060</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <a class="logo" href="#top"><img src="img/logo-mark.png" alt="" width="44" height="44"><span><b>St. Thomas</b><small>DENTAL CENTER</small></span></a>
+        <p style="margin-top:18px">Calle 2 #125<br>Los Algodones, B.C. 21970, Mexico</p>
+        <p style="margin-top:10px"><a href="https://goo.gl/maps/6yMDr25v5Puic4W96">Open in Google Maps</a></p>
+      </div>
+      <div>
+        <h3>Hours, Pacific time</h3>
+        <div class="hours"><span>Monday to Friday</span><span>8 a.m. to 4 p.m.</span><span>Saturday</span><span>8 a.m. to 2 p.m.</span><span>Sunday</span><span>Closed <span class="tbc">to confirm</span></span></div>
+      </div>
+      <div>
+        <h3>Call or write</h3>
+        <ul><li><a href="tel:+19285542060">(928) 554-2060</a></li><li><button class="add" type="button" data-drawer style="margin:0">Send your X-ray</button></li></ul>
+      </div>
+      <div>
+        <h3>Follow</h3>
+        <ul><li><a href="https://www.facebook.com/algodonesdentist">Facebook</a></li><li><a href="https://www.instagram.com/dentistalgodones/">Instagram</a></li><li><a href="https://www.youtube.com/channel/UCdM7HACu9qoY-wXE0R4Oxfw">YouTube</a></li></ul>
+      </div>
+    </div>
+    <div class="ftr-note">
+      <span>Website prototype, version 2, December 2026, for Dr. Edgar's review. Forms do not send. Prices from the clinic's published list, to be confirmed.</span>
+      <span>Photos: the clinic's own, from sttdentalmexico.com. Border photo: "LosAlgodones.JPG", public domain, via Wikimedia Commons (cropped).</span>
+    </div>
+  </div>
+</footer>
+
+<button class="bubble" type="button" data-drawer aria-label="Send your X-ray for a free review by a doctor">
+  <span class="lbl">Send your X-ray for a free review</span>
+  <span class="av"><img src="img/dr-pelayo.jpg" alt="" width="900" height="900"></span>
+</button>
+
+<div class="mbar" id="mbar" aria-hidden="true">
+  <div><small>Your estimate</small><b id="mb-tot">USD 3,270</b> <small id="mb-save" style="display:inline"></small></div>
+  <a class="btn btn-paper" href="#sheet-h">See plan</a>
+</div>
+
+<div class="scrim" id="scrim" data-drawer-close></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dr-h" aria-hidden="true">
+  <div class="dr-head">
+    <div><h2 id="dr-h">Send your X-ray</h2><p>A doctor reviews your photos or X-rays for free, and the team replies within one working day.</p></div>
+    <button class="x" type="button" aria-label="Close" data-drawer-close><svg class="i"><use href="#i-x"/></svg></button>
+  </div>
+  <div class="dr-body">
+    <form id="form" novalidate>
+      <div class="fld"><label for="f-name">Your name</label><input id="f-name" type="text" autocomplete="name" required><span class="err">Please add your name.</span></div>
+      <div class="fld"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email" required><span class="err">Please add an email we can reply to.</span></div>
+      <div class="fld"><label for="f-phone">Phone</label><input id="f-phone" type="tel" autocomplete="tel" required><span class="err">Please add a phone number.</span></div>
+      <div class="fld"><label for="f-tr">What would you like help with?</label>
+        <select id="f-tr"><option>Not sure yet</option><option>Dental implants</option><option>All-on-4 or All-on-6</option><option>Teeth in a day</option><option>Dentures or snap-on dentures</option><option>Crowns and bridges</option><option>Veneers</option><option>Root canal</option><option>Bone graft or sinus lift</option><option>Laser care or deep cleaning</option></select></div>
+      <div class="fld"><span class="lab">Photos or X-rays</span>
+        <label class="drop"><input id="f-files" type="file" multiple accept="image/jpeg,image/png,image/heic,application/pdf"><b>Choose up to 5 files</b><small>JPEG, PNG, HEIC from an iPhone, or PDF, 10 MB each. Your files are private.</small></label>
+        <ul class="files" id="files"></ul></div>
+      <div class="fld"><label for="f-note">A note for the doctor (optional)</label><textarea id="f-note" maxlength="1000"></textarea></div>
+      <label class="chk"><input type="checkbox" id="f-ok" required><span>I agree that the clinic may use my details and files to review my case and contact me.</span></label>
+      <button class="btn btn-primary" type="submit"><svg class="i"><use href="#i-arrow"/></svg>Send for a free review</button>
+    </form>
+    <div class="done" id="done" role="status">
+      <span class="seal"><svg class="i"><use href="#i-check"/></svg></span>
+      <h3>Thank you<span id="done-name"></span>.</h3>
+      <p class="muted">On the live site, your request goes to the clinic team and a doctor reviews it within one working day.</p>
+      <p class="fine">This is a prototype: nothing was sent.</p>
+      <button class="btn btn-line" type="button" data-drawer-close style="margin-top:18px">Close</button>
+    </div>
+  </div>
+</aside>
+
+<script>
+{
+const ITEMS=[
+  {g:'Implants and full arch',id:'implant',name:'Dental implant',unit:'tooth',max:32,p:750,us:1900},
+  {g:'Implants and full arch',id:'implantcrown',name:'Crown on an implant',unit:'tooth',max:32,p:600,us:1800},
+  {g:'Implants and full arch',id:'allon4',name:'All-on-4',unit:'arch',max:2,p:7200,us:25000},
+  {g:'Implants and full arch',id:'allon6',name:'All-on-6',unit:'arch',max:2,p:8250,us:27000},
+  {g:'Dentures',id:'snap2',name:'Snap-on denture, two implants',unit:'arch',max:2,p:2700,us:7400},
+  {g:'Dentures',id:'snap4',name:'Snap-on denture, four implants',unit:'arch',max:2,p:4300,us:13500},
+  {g:'Dentures',id:'denture',name:'Full denture',unit:'arch',max:2,p:300,us:1550},
+  {g:'Crowns and veneers',id:'zirconia',name:'Zirconia crown',unit:'tooth',max:32,p:380,us:1800},
+  {g:'Crowns and veneers',id:'veneer',name:'Porcelain veneer',unit:'tooth',max:32,p:330,us:1700},
+  {g:'Care and surgery',id:'rootcanal',name:'Root canal',unit:'tooth',max:32,p:200,us:1300},
+  {g:'Care and surgery',id:'deepclean',name:'Deep cleaning',unit:'quadrant',max:4,p:125,us:650},
+  {g:'Care and surgery',id:'graft',name:'Bone graft',unit:'site',max:8,p:650,us:1800},
+  {g:'Care and surgery',id:'sinus',name:'Sinus lift',unit:'side',max:2,p:850,us:4200}
+];
+const PL={tooth:'teeth',arch:'arches',quadrant:'quadrants',site:'sites',side:'sides'};
+const q={implant:2,zirconia:4,deepclean:2};
+const usd=n=>'USD\u00a0'+Math.round(n).toLocaleString('en-US');
+const per=u=>'per '+u;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=s=>document.querySelector(s);
+const $$=s=>[...document.querySelectorAll(s)];
+
+const d=new Date();
+$('#today').textContent=d.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+
+const groups=[...new Set(ITEMS.map(i=>i.g))];
+$('#chooser').innerHTML=groups.map(g=>'<div class="grp"><h3>'+g+'</h3>'+ITEMS.filter(i=>i.g===g).map(i=>
+  '<div class="row" data-row="'+i.id+'"><div><div class="nm">'+i.name+'</div><div class="meta">'+per(i.unit)+' · '+usd(i.p)+' · <span class="nw">US price '+usd(i.us)+'</span></div></div>'+
+  '<div class="step" role="group" aria-label="'+i.name+' quantity"><button type="button" data-dec="'+i.id+'" aria-label="Remove one '+i.name+'"><svg class="i"><use href="#i-minus"/></svg></button><output id="q-'+i.id+'">0</output><button type="button" data-inc="'+i.id+'" aria-label="Add one '+i.name+'"><svg class="i"><use href="#i-plus"/></svg></button></div></div>'
+).join('')+'</div>').join('');
+
+const shown={st:null,us:null,save:null};
+function tween(el,key,to){
+  const from=shown[key];shown[key]=to;
+  if(reduce||from===null||from===to){el.textContent=usd(to);return}
+  const t0=performance.now(),dur=520;
+  const step=t=>{const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(2,-10*k);el.textContent=usd(from+(to-from)*(k===1?1:e));if(k<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);
+}
+function render(flashId){
+  let st=0,us=0;
+  const rows=ITEMS.filter(i=>(q[i.id]||0)>0);
+  $('#lines').innerHTML=rows.length?rows.map(i=>{const n=q[i.id];st+=n*i.p;us+=n*i.us;
+    return '<li data-line="'+i.id+'"><span>'+i.name+'</span><small>'+n+' '+(n===1?i.unit:PL[i.unit])+' × '+usd(i.p)+'</small><b>'+usd(n*i.p)+'</b></li>'}).join('')
+    :'<li class="empty">Add a treatment to start your plan.</li>';
+  ITEMS.forEach(i=>{const n=q[i.id]||0;$('#q-'+i.id).textContent=n;
+    $('[data-dec="'+i.id+'"]').disabled=n<=0;$('[data-inc="'+i.id+'"]').disabled=n>=i.max;
+    $('[data-row="'+i.id+'"]').classList.toggle('on',n>0)});
+  const save=us-st,pct=us?Math.round(save/us*100):0;
+  tween($('#t-st'),'st',st);tween($('#t-us'),'us',us);tween($('#t-save'),'save',save);
+  $('#t-pct').textContent=pct+'% less';
+  $('#mb-tot').textContent=usd(st);$('#mb-save').textContent=save>0?' · you save '+usd(save):'';
+  if(flashId){const li=$('[data-line="'+flashId+'"]');if(li){li.classList.remove('flash');void li.offsetWidth;li.classList.add('flash')}}
+  updateBar();
+}
+document.addEventListener('click',e=>{
+  const inc=e.target.closest('[data-inc]'),dec=e.target.closest('[data-dec]'),add=e.target.closest('[data-add]');
+  if(inc){const id=inc.dataset.inc,it=ITEMS.find(i=>i.id===id);q[id]=Math.min(it.max,(q[id]||0)+1);render(id)}
+  if(dec){const id=dec.dataset.dec;q[id]=Math.max(0,(q[id]||0)-1);render()}
+  if(add){const id=add.dataset.add,it=ITEMS.find(i=>i.id===id);q[id]=Math.min(it.max,(q[id]||0)+1);render(id);
+    $('#estimator').scrollIntoView({behavior:reduce?'auto':'smooth'});}
+});
+
+/* Bottom bar on phones */
+let estIn=false,sheetIn=false;
+const bar=$('#mbar');
+function updateBar(){
+  const any=ITEMS.some(i=>(q[i.id]||0)>0);
+  const on=estIn&&!sheetIn&&any&&innerWidth<=900;
+  bar.classList.toggle('show',on);document.body.classList.toggle('bar-on',on);bar.setAttribute('aria-hidden',on?'false':'true');
+}
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.target.id==='estimator')estIn=en.isIntersecting;else sheetIn=en.isIntersecting});updateBar();updBub()},{threshold:0});
+io.observe($('#estimator'));io.observe($('.sheet'));
+addEventListener('resize',updateBar);
+
+/* Bubble waits until the hero is passed on phones */
+const bub=$('.bubble');
+let heroIn=true;
+const updBub=()=>bub.classList.toggle('away',heroIn||estIn);
+const hio=new IntersectionObserver(es=>{heroIn=es[0].isIntersecting;updBub()},{threshold:.1});
+hio.observe($('.hero'));
+
+/* Route line draws once */
+const route=$('#route');
+const rio=new IntersectionObserver(es=>{if(es[0].isIntersecting){route.classList.remove('pre');rio.disconnect()}},{threshold:.35});
+if(!reduce)route.classList.add('pre');
+rio.observe(route);
+
+/* Header shadow */
+const hdr=$('.hdr');
+const onScroll=()=>hdr.classList.toggle('scrolled',scrollY>8);
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* Menu */
+const menu=$('#menu'),mOpen=$('[data-menu-open]');
+const setMenu=o=>{menu.classList.toggle('open',o);mOpen.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';if(o)menu.querySelector('.x').focus();else mOpen.focus()};
+mOpen.addEventListener('click',()=>setMenu(true));
+$$('[data-menu-close]').forEach(a=>a.addEventListener('click',()=>{if(menu.classList.contains('open'))setMenu(false)}));
+
+/* Drawer */
+const drawer=$('#drawer'),scrim=$('#scrim'),form=$('#form'),done=$('#done');
+let lastFocus=null;
+function openDrawer(withPlan){
+  lastFocus=document.activeElement;
+  if(withPlan){const rows=ITEMS.filter(i=>(q[i.id]||0)>0);
+    if(rows.length)$('#f-note').value='My estimate: '+rows.map(i=>i.name+' × '+q[i.id]).join(', ')+'. St. Thomas total '+$('#t-st').textContent+'.';}
+  form.hidden=false;done.classList.remove('show');
+  drawer.classList.add('open');scrim.classList.add('open');drawer.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';
+  setTimeout(()=>$('#f-name').focus(),60);
+}
+function closeDrawer(){drawer.classList.remove('open');scrim.classList.remove('open');drawer.setAttribute('aria-hidden','true');document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+$$('[data-drawer]').forEach(b=>b.addEventListener('click',()=>openDrawer(b.hasAttribute('data-plan'))));
+$$('[data-drawer-close]').forEach(b=>b.addEventListener('click',closeDrawer));
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){if(drawer.classList.contains('open'))closeDrawer();else if(menu.classList.contains('open'))setMenu(false)}
+  const trapIn=drawer.classList.contains('open')?drawer:menu.classList.contains('open')?menu:null;
+  if(e.key==='Tab'&&trapIn){
+    const f=[...trapIn.querySelectorAll('button,input,select,textarea,a[href]')].filter(x=>!x.disabled&&x.offsetParent!==null);
+    if(!f.length)return;const first=f[0],last=f[f.length-1];
+    if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}
+    else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}
+  }
+});
+$('#f-files').addEventListener('change',e=>{
+  const fs=[...e.target.files].slice(0,5);
+  $('#files').innerHTML=fs.map(f=>{const big=f.size>10*1024*1024;const li=document.createElement('li');li.textContent=(big?'Too large, over 10 MB: ':'')+f.name;return li.outerHTML}).join('')+(e.target.files.length>5?'<li>Only the first 5 files are kept.</li>':'');
+});
+form.addEventListener('submit',e=>{
+  e.preventDefault();let ok=true;
+  [['#f-name',v=>v.trim().length>1],['#f-email',v=>/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)],['#f-phone',v=>v.replace(/\D/g,'').length>=7]].forEach(([s,t])=>{
+    const el=$(s),fld=el.closest('.fld'),good=t(el.value);fld.classList.toggle('bad',!good);el.setAttribute('aria-invalid',!good);if(!good&&ok){el.focus();ok=false}});
+  const c=$('#f-ok');if(!c.checked){if(ok)c.focus();ok=false;c.closest('.chk').style.color='#A3361E'}else c.closest('.chk').style.color='';
+  if(!ok)return;
+  $('#done-name').textContent=', '+$('#f-name').value.trim().split(' ')[0];
+  form.hidden=true;done.classList.add('show');done.querySelector('button').focus();
+});
+
+render();
+}
+</script>
+</body>
+</html>
